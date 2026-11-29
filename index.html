@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MathKids - platform belajar matematika SD kelas 1 sampai 6.">
+  <title>MathKids — Belajar Matematika Jadi Menyenangkan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/static-app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="MathKids Beranda"><span class="brand-mark">🧮</span><span>MathKids</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Beranda</a><a href="#materi">Materi</a><a href="#kuis">Kuis</a><a href="#game">Game</a>
+      <a href="#riwayat" data-auth-only hidden>Riwayat</a>
+      <a href="#admin" data-admin-only hidden>Admin</a>
+      <span class="nav-user" id="navUser"></span>
+      <a class="btn btn-small" id="navAuth" href="#login">Masuk</a>
+      <button class="btn btn-small btn-outline" id="logoutBtn" hidden>Keluar</button>
+    </nav>
+  </header>
+  <main class="container" id="app" tabindex="-1"></main>
+  <footer class="footer"><strong>MathKids</strong><span>Belajar matematika dengan cara yang menyenangkan ✨</span><span>© <span id="year"></span> MathKids</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
